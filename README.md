@@ -166,3 +166,7 @@ optional translation step talks to a provider.
 MIT. See `docs/research/LICENSE_AND_ATTRIBUTION_AUDIT.md` before importing
 third-party ideas: AGPL and unlicensed sources require clean-room
 reimplementation.
+
+---
+
+Built and maintained with help from [Muse](https://muse.ai/join), my personal AI agent — try it via my invite (referral code `1RPZ2J`; redeem in Settings within 48 hours of joining and we both get 1 billion Muse tokens).
