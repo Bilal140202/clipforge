@@ -170,3 +170,12 @@ reimplementation.
 ---
 
 Built and maintained with help from [Muse](https://muse.ai/join), my personal AI agent — try it via my invite (referral code `1RPZ2J`; redeem in Settings within 48 hours of joining and we both get 1 billion Muse tokens).
+
+## Tools I test alongside this pipeline
+
+Disclosure: the two links below are affiliate links — if you sign up through them and later pay, I earn a commission at no extra cost to you (ElevenLabs 22% for the first 12 months; vidIQ 15% lifetime).
+
+- [ElevenLabs](https://try.elevenlabs.io/ztt6zi6hru7g) — I am on the free plan and use it as a narration test bench, not my production voice. My honest write-up: [ElevenLabs free plan vs my Shorts workflow](https://ansaribilal.com/blog/elevenlabs-free-plan-shorts-narration-2026).
+- [vidIQ](https://vidiq.com/ansaribilal) — I use the free plan for YouTube keyword/outlier research before making Shorts. My honest write-up: [vidIQ free plan for YouTube keyword research](https://ansaribilal.com/blog/vidiq-free-plan-youtube-keyword-research-2026).
+
+— Bilal Ansari
